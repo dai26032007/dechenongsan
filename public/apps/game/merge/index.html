@@ -1,0 +1,52 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Game:Happy Merge</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="shortcut icon" href="//c.eop.edu.vn/cdn/favicon.ico" type="image/ico" />
+    <meta name="full-screen" content="true" />
+    <meta name="screen-orientation" content="portrait" />
+    <meta name="x5-fullscreen" content="true" />
+    <meta name="360-fullscreen" content="true" />
+    <style>
+        @font-face {
+            font-family: 'game_font';
+            src: url('resource/fonts/game_font.otf') format('truetype')
+        }
+
+        html,
+        body {
+            -ms-touch-action: none;
+            background: #84c425;
+            padding: 0;
+            border: 0;
+            margin: 0;
+            height: 100%;
+            font-family: 'game_font'
+        }
+
+        .egret-player {
+            margin: auto;
+            width: 100%;
+            height: 100%
+        }
+    </style>
+    <script>
+        if (document.location.href.indexOf('/apps/game/merge/') === -1)
+            document.location.href = '/apps/game/merge/';
+        var $SERVER_URL = 'https://eop.edu.vn/apps/game/merge';
+    </script>
+</head>
+
+<body>
+    <div class="egret-player" data-entry-class="Main" data-show-fps="false" data-orientation="auto" data-scale-mode="fixedWidth" data-frame-rate="60" data-content-width="720" data-content-height="1280" data-show-paint-rect="false" data-multi-fingered="2"
+        data-show-log="false" data-show-fps-style="x:200:0,size:12,textColor:0xffffff,bgAlpha:0.2">
+    </div>
+    <script src="/static/modules/game/fbinstant.6.1.js"></script>
+    <script src="/static/modules/game/gmerge.js"></script>
+</body>
+
+</html>
