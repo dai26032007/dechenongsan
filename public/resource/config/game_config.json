@@ -1,0 +1,32 @@
+{
+  "double_plant_ad_interval": 14400,
+  "double_plant_ad_times": 2,
+  "double_harvest_ad_interval": 14400,
+  "double_harvest_ad_times": 2,
+  "speedup_build_ad_interval": 7200,
+  "speedup_build_ad_times": 3,
+  "speedup_product_ad_interval": 21600,
+  "speedup_product_ad_times": 4,
+  "speedup_order_ad_interval": 7200,
+  "speedup_order_ad_times": 5,
+  "speedup_diamond_rate": 50,
+  "get_material_ad_interval": 3600,
+  "get_material_ad_times": 2,
+  "get_material_ask_rate": 0.8,
+  "player_start_coin": 250,
+  "player_start_diamond": 10,
+  "buy_double_harvest_diamond": 10,
+  "buy_double_plant_diamond": 10,
+  "refresh_vendor_ad_interval": 3600,
+  "refresh_vendor_ad_times": 5,
+  "refresh_vendor_auto_interval": 21600,
+  "unlock_vendor_diamond": [
+    5,
+    10,
+    20,
+    40
+  ],
+  "vendor_slot_total": 6,
+  "disable_share_reward": true,
+  "disable_invite": false
+}
