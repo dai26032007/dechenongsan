@@ -1,1 +1,4 @@
-{"initial":["/apps/game/merge/resource/js/all.js"],"game":[]}
+{
+  "initial": ["/game/js/all.js"],
+  "game": []
+}
